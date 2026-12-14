@@ -1062,5 +1062,58 @@ Adapted for project cards.
         transition: none;
     }
 }
+/* ==================== PROYECTOS 3D (VERSIÓN GENERALISTA) ========================== */
 
+.tarjetas-3d {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 900px;
+    margin-inline: auto;
+}
+
+.tarjetas-3d .miniatura {
+    aspect-ratio: 16 / 10;
+}
+
+.otras-disciplinas {
+    max-width: 640px;
+    margin: 4rem auto 0;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(255, 254, 247, 0.25);
+    text-align: center;
+}
+
+.otras-disciplinas h3 {
+    font-family: var(--font1);
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.otras-disciplinas p {
+    margin: 0.8rem auto 1.5rem;
+    opacity: 0.85;
+}
+
+.boton-otras {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    border-radius: 12px;
+    background: var(--lila);
+    color: var(--negro);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s, transform 0.25s;
+}
+
+.boton-otras:hover {
+    background: var(--marfil);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .tarjetas-3d {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+}
 /* YAN */
